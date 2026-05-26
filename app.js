@@ -30,7 +30,7 @@ document.addEventListener("DOMContentLoaded", () => {
   // --- App State ---
   let iconSize = parseInt(sizeSlider.value, 10);
   let strokeWidth = parseFloat(strokeSlider.value);
-  let strokeColor = "#6366f1"; // Default Indigo
+  let strokeColor = "#000000"; // Default Black
   let strokeLinecap = "round";
   let strokeLinejoin = "round";
   
